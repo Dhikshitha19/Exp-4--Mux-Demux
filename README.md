@@ -16,8 +16,11 @@ Boolean Functions
 
 ## Design / RTL Program
 
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 110945" src="https://github.com/user-attachments/assets/01660856-864e-4f10-bcd2-8ecb6c98df2c" />
 
 ## **Testbench Program
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 111001" src="https://github.com/user-attachments/assets/2bac62cc-41ef-413b-b5f5-3a7273135b67" />
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 111010" src="https://github.com/user-attachments/assets/0c41ee06-d55d-4323-847b-673a22bce24d" />
 
 
 
@@ -84,6 +87,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
+<img width="1917" height="1020" alt="Screenshot 2026-11-30 113623" src="https://github.com/user-attachments/assets/ce82d053-8254-43b3-a79e-9095dfccab65" />
 
 
 ## Viva-Voce Questions
